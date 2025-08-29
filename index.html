@@ -1,0 +1,264 @@
+<!doctype html>
+
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>é hora de fazer grana — hub criador</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#05040a; --card:#0c0b12; --accent:#7ef9a6; --accent-2:#6ec0ff; --muted:#9aa3b2;
+      --glass: rgba(255,255,255,0.04);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:radial-gradient(1200px 600px at 10% 10%, rgba(110,192,255,0.05), transparent), linear-gradient(180deg,#03030a 0%, #05050b 100%);color:#e6eef8}
+    header{display:flex;align-items:center;justify-content:space-between;padding:28px 40px;border-bottom:1px solid rgba(255,255,255,0.03)}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(120deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-family:Orbitron;color:#041826;font-weight:700}
+    h1{font-family:Orbitron;margin:0;font-size:20px}
+    header p{margin:0;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:12px}
+    .btn{background:var(--glass);border:1px solid rgba(255,255,255,0.03);padding:10px 14px;border-radius:10px;color:var(--accent);font-weight:600;text-decoration:none}main{padding:36px 40px}
+.hero{display:flex;gap:28px;align-items:center}
+.hero-left{flex:1}
+.hero-right{width:420px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);padding:18px;border-radius:14px;backdrop-filter: blur(6px)}
+.kicker{color:var(--accent);font-weight:700;font-size:12px}
+.lead{font-size:28px;margin:8px 0 14px;line-height:1.02;font-family:Orbitron}
+.muted{color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.tool{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border:1px solid rgba(255,255,255,0.02)}
+.tool h3{margin:0 0 8px;font-size:15px}
+.links{display:flex;flex-direction:column;gap:8px}
+a.link{display:inline-flex;align-items:center;gap:8px;padding:8px;border-radius:8px;text-decoration:none;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02);color:#dffbf0;font-weight:600}
+a.small{font-size:13px;color:var(--muted);font-weight:500}
+
+.prompts{margin-top:20px;display:grid;grid-template-columns:1fr 420px;gap:20px}
+.prompt-card{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);border:1px solid rgba(255,255,255,0.02)}
+.prompt{background:rgba(0,0,0,0.35);padding:12px;border-radius:8px;font-family:monospace;font-size:13px;white-space:pre-wrap}
+
+footer{padding:28px 40px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+
+/* responsive */
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)} .hero-right{display:none}.prompts{grid-template-columns:1fr}}
+@media (max-width:640px){.grid{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start;gap:10px}}
+
+/* neon micro accents */
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg, rgba(126,249,166,0.08), rgba(110,192,255,0.06));border:1px solid rgba(126,249,166,0.15);color:var(--accent);font-weight:700}
+
+/* copy button */
+.copy{cursor:pointer;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:var(--accent-2);font-weight:600}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">$</div>
+      <div>
+        <h1>é hora de fazer grana</h1>
+        <p class="muted">hub gratuito pra criador — ferramentas, prompts e vídeos prontos</p>
+      </div>
+    </div>
+    <nav>
+      <a class="btn" href="#tools">ferramentas</a>
+      <a class="btn" href="#prompts">prompts lendários</a>
+      <a class="btn" href="#clips">clips & vídeos</a>
+      <a class="btn" href="#contato">contato</a>
+    </nav>
+  </header>  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <div class="card">
+          <div class="kicker">vibe: inteligência artificial • totalmente grátis</div>
+          <h2 class="lead">o hub definitivo para quem quer criar e lucrar — sem papo furado.</h2>
+          <p class="muted">coleção curada de sites gratuitos, prompts poderosos (prontos pra copiar) e links de bancos de vídeo, áudio e assets — tudo com estética futurista e botões que funcionam.</p>
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn" href="#prompts">ver prompts</a>
+            <a class="btn" href="#tools">ver ferramentas</a>
+            <a class="btn" href="#clips">clips grátis</a>
+          </div>
+        </div><div class="grid" id="tools" style="margin-top:18px">
+      <div class="tool card">
+        <h3>bancos de vídeo grátis</h3>
+        <div class="links">
+          <a class="link" target="_blank" href="https://clip.cafe/?srsltid=AfmBOooPw2a3i35XauU8Kmj8Ni3DbZLGv9tLe5czJAL0Tk6XrU06CUsd">clips café (clip.cafe)</a>
+          <a class="link" target="_blank" href="https://www.pexels.com/videos/">pexels - vídeos</a>
+          <a class="link" target="_blank" href="https://pixabay.com/videos/">pixabay - vídeos</a>
+          <a class="link" target="_blank" href="https://mixkit.co/">mixkit - vídeos e templates</a>
+          <a class="link" target="_blank" href="https://www.coverr.co/">coverr - vídeos gratuitos</a>
+        </div>
+      </div>
+
+      <div class="tool card">
+        <h3>áudio & efeitos</h3>
+        <div class="links">
+          <a class="link" target="_blank" href="https://freesound.org/">freesound - efeitos e samples</a>
+          <a class="link" target="_blank" href="https://www.zapsplat.com/">zapsplat - efeitos (grátis)</a>
+          <a class="link" target="_blank" href="https://www.bensound.com/">bensound - trilhas livres</a>
+        </div>
+      </div>
+
+      <div class="tool card">
+        <h3>imagens & thumbnails</h3>
+        <div class="links">
+          <a class="link" target="_blank" href="https://unsplash.com/">unsplash - imagens</a>
+          <a class="link" target="_blank" href="https://www.canva.com/">canva - templates (versão grátis)</a>
+          <a class="link" target="_blank" href="https://remove.bg/">remove.bg - remover fundo (free limit)</a>
+        </div>
+      </div>
+
+      <div class="tool card">
+        <h3>edição rápida online</h3>
+        <div class="links">
+          <a class="link" target="_blank" href="https://www.veed.io/">veed.io - editor online</a>
+          <a class="link" target="_blank" href="https://www.capcut.com/">capcut - editor (web)</a>
+          <a class="link" target="_blank" href="https://www.descript.com/">descript - editor (limited free)</a>
+        </div>
+      </div>
+
+      <div class="tool card">
+        <h3>boom: growth & analytics</h3>
+        <div class="links">
+          <a class="link" target="_blank" href="https://analytics.google.com/">google analytics</a>
+          <a class="link" target="_blank" href="https://studio.youtube.com/">youtube studio</a>
+          <a class="link" target="_blank" href="https://trendalytics.ai/">trendalytics (insights)</a>
+        </div>
+      </div>
+
+      <div class="tool card">
+        <h3>coleções & templates</h3>
+        <div class="links">
+          <a class="link" target="_blank" href="#">lmarena — (adiciona o link oficial aqui)</a>
+          <a class="link" target="_blank" href="#">coleção premium - placeholder</a>
+          <a class="link" target="_blank" href="#">outros tesouros — placeholder</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="prompts" class="prompts">
+      <div>
+        <div class="prompt-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div class="kicker">prompts mais poderosos (prontos pra copiar)</div>
+              <h3 style="margin:6px 0 10px">biblioteca suprema — copy, venda, roteiro, thumbnail</h3>
+            </div>
+            <div class="pill">100% grátis • ultrafocados</div>
+          </div>
+
+          <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+            <div>
+              <div style="font-weight:700;margin-bottom:6px">prompt: copy de venda que converte rápido</div>
+              <div class="prompt" id="p1">venda rápida: você é um criador que resolve o problema x. escreva 6 linhas curtas, urgentes, com emotivos curtos, call-to-action explícito e 3 variações de título de 4 palavras. foco: obter e-mail ou clique. tom: agressivo porém elegante.</div>
+              <div style="margin-top:8px"><button class="copy" data-target="p1">copiar</button></div>
+            </div>
+
+            <div>
+              <div style="font-weight:700;margin-bottom:6px">prompt: roteirizar corte viral para tiktok</div>
+              <div class="prompt" id="p2">roteiro corte: comece com hook de 1-2 palavras, mostre o conflito em 3 segundos, entregue 3 fatos/imagens impactantes, finalize com CTA que pede salvar/compartilhar. cada cena 1-3s. descreva visual + sugestão de música.</div>
+              <div style="margin-top:8px"><button class="copy" data-target="p2">copiar</button></div>
+            </div>
+
+            <div>
+              <div style="font-weight:700;margin-bottom:6px">prompt: criar thumbnail magnética</div>
+              <div class="prompt" id="p3">thumbnail: descreva um layout simples que maximiza CTR: rosto em close 60%, texto 3 palavras em caixa alta, cor de contraste, elemento de curiosidade. inclua ideia de emoji e cor de fundo.</div>
+              <div style="margin-top:8px"><button class="copy" data-target="p3">copiar</button></div>
+            </div>
+
+            <div>
+              <div style="font-weight:700;margin-bottom:6px">prompt: prompt para manipulação de imagem (fx cinema)</div>
+              <div class="prompt" id="p4">fx cinema: converta imagem comum em cena de filme noir futurista: instruções de iluminação, LUTs sugeridas, grain, contraste, e descrição do ambiente para IA de imagem.</div>
+              <div style="margin-top:8px"><button class="copy" data-target="p4">copiar</button></div>
+            </div>
+
+            <div>
+              <div style="font-weight:700;margin-bottom:6px">prompt: script curto para venda por áudio</div>
+              <div class="prompt" id="p5">audio sale: escreva 30s de script com ritmo rimado, 3 pausas para respiro, uma oferta e link. tom: cravador, confiante, garantido.</div>
+              <div style="margin-top:8px"><button class="copy" data-target="p5">copiar</button></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card" style="position:sticky;top:24px">
+          <h3 style="margin-top:0">prompt factory — seus prompts instantâneos</h3>
+          <p class="muted">cole e adapte. clique copiar e cole na sua IA favorita.</p>
+          <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
+            <button class="btn" onclick="openQuick('copy')">copiar todos (txt)</button>
+            <button class="btn" onclick="openQuick('ideas')">gerar variações</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4 style="margin:0 0 8px">dicas rápidas</h4>
+          <ul class="muted" style="padding-left:16px;margin-top:6px">
+            <li>sempre use hook nos primeiros 1–2s</li>
+            <li>use legendas curtas e bold</li>
+            <li>teste 3 thumbnails em paralelo</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+  </div>
+
+  <div class="hero-right">
+    <div class="card">
+      <h3 style="margin-top:0">clips & downloads</h3>
+      <p class="muted">links diretos e ferramentas para cortar e exportar — pronto pra usar.</p>
+      <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
+        <a class="link" href="https://clip.cafe/?srsltid=AfmBOooPw2a3i35XauU8Kmj8Ni3DbZLGv9tLe5czJAL0Tk6XrU06CUsd" target="_blank">clip.cafe — banco de cortes (link direto)</a>
+        <a class="link" href="https://mixkit.co/free-stock-video/" target="_blank">mixkit — vídeos grátis</a>
+        <a class="link" href="https://www.pexels.com/videos/" target="_blank">pexels vídeos</a>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px">
+      <h4 style="margin:0 0 10px">quick tools</h4>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <a class="small" href="#" onclick="alert('instale o link oficial do lmarena na edição')">lmarena — adicionar link</a>
+        <a class="small" href="#">cole o seu recurso favorito aqui</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer id="contato">
+    <div class="muted">feito pra criadores • design futurista • todos os links abrem em nova aba</div>
+    <div style="display:flex;gap:12px;align-items:center">
+      <a class="btn" href="#">editar site</a>
+      <a class="btn" href="#" onclick="copyAllPrompts()">baixar prompts</a>
+    </div>
+  </footer>  <script>
+    // copy single prompt
+    document.querySelectorAll('.copy').forEach(btn=>{
+      btn.addEventListener('click',e=>{
+        const id = btn.getAttribute('data-target');
+        const txt = document.getElementById(id).innerText.trim();
+        navigator.clipboard.writeText(txt).then(()=>{
+          btn.innerText='copiado ✅';setTimeout(()=>btn.innerText='copiar',1200);
+        }).catch(()=>{alert('não foi possível copiar');});
+      });
+    });
+
+    function copyAllPrompts(){
+      const items = Array.from(document.querySelectorAll('.prompt')).map(el=>el.innerText.trim()).join('\n\n---\n\n');
+      const blob = new Blob([items], {type:'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'prompts_ehora_de_fazer_grana.txt'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    }
+
+    function openQuick(mode){
+      if(mode==='copy') copyAllPrompts();
+      else alert('gerador de variações ativado — função demo (adicione integração com sua IA preferida)');
+    }
+  </script></body>
+</html>
